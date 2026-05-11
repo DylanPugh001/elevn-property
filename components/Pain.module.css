@@ -1,0 +1,101 @@
+.pain {
+  padding: 120px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sectionEyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--yellow);
+  margin-bottom: 20px;
+}
+
+.sectionTitle {
+  font-family: var(--font-display);
+  font-size: clamp(40px, 5vw, 64px);
+  line-height: 1;
+  color: var(--offwhite);
+  margin-bottom: 24px;
+}
+
+.sectionBody {
+  font-size: 17px;
+  line-height: 1.8;
+  color: var(--muted);
+  max-width: 620px;
+  margin-bottom: 60px;
+}
+
+.painGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  background: var(--border);
+}
+
+.painCard {
+  background: var(--surface);
+  padding: 40px;
+  position: relative;
+  overflow: hidden;
+  transition: background 0.2s;
+}
+
+.painCard:hover {
+  background: var(--mid);
+}
+
+.painCard::before {
+  content: attr(data-num);
+  font-family: var(--font-display);
+  font-size: 100px;
+  color: rgba(255, 59, 59, 0.04);
+  position: absolute;
+  top: -10px;
+  right: 20px;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.painIcon {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.painTitle {
+  font-family: var(--font-display);
+  font-size: 26px;
+  color: var(--offwhite);
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
+}
+
+.painDesc {
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.painStat {
+  margin-top: 20px;
+  display: inline-block;
+  background: rgba(255, 59, 59, 0.08);
+  border: 1px solid rgba(255, 59, 59, 0.15);
+  color: var(--yellow);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  padding: 5px 12px;
+  border-radius: 2px;
+}
+
+@media (max-width: 900px) {
+  .pain {
+    padding: 80px 20px;
+  }
+  .painGrid {
+    grid-template-columns: 1fr;
+  }
+}

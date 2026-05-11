@@ -1,0 +1,207 @@
+.cases {
+  padding: 120px 40px 0;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+}
+
+.casesInner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.casesLayout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.sectionEyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--yellow);
+  margin-bottom: 20px;
+}
+
+.sectionTitle {
+  font-family: var(--font-display);
+  font-size: clamp(40px, 5vw, 64px);
+  line-height: 1;
+  color: var(--offwhite);
+  margin-bottom: 24px;
+}
+
+.sectionBody {
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.carousel {
+  background: var(--black);
+  border: 1px solid var(--border);
+  padding: 48px 40px;
+  position: relative;
+}
+
+.carouselHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.caseClient {
+  font-family: var(--font-display);
+  font-size: 28px;
+  color: var(--offwhite);
+  line-height: 1.1;
+  margin-bottom: 6px;
+}
+
+.caseIndustry {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: 0.08em;
+}
+
+.carouselArrows {
+  display: flex;
+  gap: 8px;
+}
+
+.arrow {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  border-radius: 2px;
+  transition: all 0.2s;
+}
+
+.arrow:hover {
+  border-color: var(--yellow);
+  color: var(--yellow);
+}
+
+.caseBody {
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+
+.caseMetrics {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.metric {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.metricVal {
+  font-family: var(--font-display);
+  font-size: 36px;
+  color: var(--yellow);
+  line-height: 1;
+}
+
+.metricLabel {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.carouselDots {
+  display: flex;
+  gap: 8px;
+  margin-top: 40px;
+}
+
+.dot {
+  width: 32px;
+  height: 3px;
+  background: var(--border);
+  border: none;
+  cursor: pointer;
+  border-radius: 1px;
+  transition: background 0.2s;
+}
+
+.dotActive {
+  background: var(--yellow);
+}
+
+.pilotNote {
+  padding: 32px 40px;
+  border: 1px solid var(--border);
+  background: var(--black);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  margin-top: 80px;
+  margin-bottom: 80px;
+}
+
+.pilotNoteText {
+  font-size: 15px;
+  color: var(--muted);
+  max-width: 580px;
+}
+
+.pilotNoteText strong {
+  color: var(--text);
+}
+
+.btnPrimary {
+  background: var(--yellow);
+  color: var(--black);
+  padding: 16px 32px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 2px;
+  transition: transform 0.15s, background 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+[data-theme="light"] .btnPrimary {
+  color: #FFFFFF;
+}
+
+.btnPrimary:hover {
+  transform: translateY(-2px);
+  background: var(--yellow-dim);
+}
+
+@media (max-width: 900px) {
+  .cases {
+    padding: 80px 20px;
+  }
+  .casesLayout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .pilotNote {
+    flex-direction: column;
+  }
+}

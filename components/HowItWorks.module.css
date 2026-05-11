@@ -1,0 +1,107 @@
+.how {
+  padding: 120px 40px;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.howInner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.howHeader {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  margin-bottom: 80px;
+  align-items: end;
+}
+
+.sectionEyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--yellow);
+  margin-bottom: 20px;
+}
+
+.sectionTitle {
+  font-family: var(--font-display);
+  font-size: clamp(40px, 5vw, 64px);
+  line-height: 1;
+  color: var(--offwhite);
+  margin-bottom: 24px;
+}
+
+.sectionBody {
+  font-size: 17px;
+  line-height: 1.8;
+  color: var(--muted);
+  margin-bottom: 60px;
+}
+
+.howSteps {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.step {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 0;
+  background: var(--black);
+  border: 1px solid var(--border);
+  transition: border-color 0.2s;
+  cursor: default;
+}
+
+.step:hover {
+  border-color: var(--yellow);
+}
+
+.step:hover .stepNum {
+  background: var(--yellow);
+  color: var(--black);
+}
+
+.stepNum {
+  font-family: var(--font-display);
+  font-size: 22px;
+  color: var(--yellow);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 59, 59, 0.05);
+  border-right: 1px solid var(--border);
+  transition: background 0.2s, color 0.2s;
+  min-height: 80px;
+}
+
+.stepContent {
+  padding: 20px 24px;
+}
+
+.stepTitle {
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--offwhite);
+  margin-bottom: 4px;
+}
+
+.stepDesc {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .how {
+    padding: 80px 20px;
+  }
+  .howHeader {
+    grid-template-columns: 1fr;
+  }
+}
