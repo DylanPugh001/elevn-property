@@ -4,7 +4,7 @@ const trustItems = [
   "POPIA Compliant",
   "WhatsApp Business API Certified",
   "Property24 + Private Property Integration",
-  "Gauteng-Based Team",
+  "South African Team",
   "14-Day Pilot — No Commitment",
 ];
 

@@ -6,7 +6,7 @@ import styles from "./Cases.module.css";
 const caseStudies = [
   {
     client: "The Email Marketers",
-    industry: "Marketing Agency",
+    industry: "Marketing Agency · USA",
     description: "We reduced 4-hour tasks to 15 minutes across 27 automation pipelines — eliminating 100+ hours of weekly manual work for a 30+ client operation through custom AI systems and end-to-end campaign automation.",
     metrics: [
       { val: "100+", label: "hours saved weekly" },
@@ -15,8 +15,8 @@ const caseStudies = [
     ],
   },
   {
-    client: "Digiton.ai",
-    industry: "Marketing Agency · Portugal",
+    client: "Chazemo EV",
+    industry: "EV Infrastructure · Portugal",
     description: "We built a business intelligence platform for EV charging stations in Portugal — automating subscription management for 600+ clients, recovering significant uncollected revenue, and delivering a complete brand identity and market entry strategy from scratch.",
     metrics: [
       { val: "600+", label: "Clients Automated" },
@@ -25,7 +25,7 @@ const caseStudies = [
   },
   {
     client: "Diaspo",
-    industry: "Financial Services · Remote",
+    industry: "Financial Services · Angola",
     description: "Built a RAG-powered AI chatbot trained on proprietary financial data and automated core CRM workflows. Client response times dropped from hours to seconds. Manual processing was reduced by 70%, enabling the team to handle significantly higher client volume without adding headcount.",
     metrics: [
       { val: "70%", label: "Reduction in manual processing" },

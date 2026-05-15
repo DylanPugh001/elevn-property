@@ -8,7 +8,7 @@ export default function Hero() {
       <div className={styles.heroGridBg}></div>
 
       <div className={styles.heroContent}>
-        <div className={styles.heroTag}>SA Property Automation — Gauteng-Based</div>
+        <div className={styles.heroTag}>SA Property Automation</div>
 
         <h1 className={styles.heroHeadline}>
           STOP LOSING<br />

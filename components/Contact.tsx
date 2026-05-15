@@ -31,7 +31,7 @@ export default function Contact() {
       />
 
       <div className={styles.contactNote}>
-        Based in Johannesburg · Currently onboarding Gauteng pilot clients · POPIA compliant · 5-day setup
+        Based in Johannesburg · POPIA compliant · 5-day setup
       </div>
     </section>
   );

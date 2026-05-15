@@ -57,7 +57,7 @@ export default function Barriers() {
         {barriers.map((b) => (
           <div
             key={b.num}
-            className={`${styles.barrierCard} ${b.featured ? styles.featured : ""}`}
+            className={styles.barrierCard}
           >
             <div className={styles.barrierNum}>// {b.num}</div>
             <div className={styles.barrierTitle}>{b.title}</div>

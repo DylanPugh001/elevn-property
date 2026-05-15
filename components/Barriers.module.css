@@ -46,22 +46,17 @@
 }
 
 .barrierCard:hover {
-  background: var(--mid);
-}
-
-.barrierCard.featured {
   background: var(--yellow);
-  grid-column: span 1;
 }
 
-.barrierCard.featured .barrierTitle,
-.barrierCard.featured .barrierBody,
-.barrierCard.featured .barrierTag {
+.barrierCard:hover .barrierTitle,
+.barrierCard:hover .barrierBody,
+.barrierCard:hover .barrierTag {
   color: var(--black);
 }
 
-.barrierCard.featured .barrierIcon {
-  filter: none;
+.barrierCard:hover .barrierNum {
+  color: rgba(0, 0, 0, 0.4);
 }
 
 .barrierNum {
@@ -70,10 +65,6 @@
   color: var(--muted);
   letter-spacing: 0.1em;
   margin-bottom: 24px;
-}
-
-.barrierCard.featured .barrierNum {
-  color: rgba(0, 0, 0, 0.4);
 }
 
 .barrierIcon {
